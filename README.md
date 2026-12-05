@@ -1,5 +1,3 @@
-<img src="assets/banner.svg" alt="Mohsin, Senior Quality Engineer Analyst and SDET" width="100%" />
-
 # Hi, I'm Mohsin
 
 **I break software before your users do, then automate the test so the bug never comes back.**
