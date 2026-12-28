@@ -21,6 +21,7 @@ Bugs I fixed inside the tools testers rely on.
 
 - **[e2e](https://github.com/e2e-inc/e2e)**, the next-generation agentic e2e framework for web and mobile (14k★): [date patterns in the replay cache](https://github.com/e2e-inc/e2e/pull/1511), and [failure screenshots as GitLab attachments in JUnit](https://github.com/e2e-inc/e2e/pull/1526).
 - **[Selenium](https://github.com/SeleniumHQ/selenium)** (Python bindings): [`Select` escapes trailing double quotes correctly](https://github.com/SeleniumHQ/selenium/pull/18292), and [`Select` finds options by value with XPath](https://github.com/SeleniumHQ/selenium/pull/18305).
+- **[test-reporter](https://github.com/dorny/test-reporter)**, which shows test results in GitHub Actions: [documented that `checks: write` is only needed without `use-actions-summary`](https://github.com/dorny/test-reporter/pull/865).
 
 ## Community examples
 
@@ -28,6 +29,7 @@ Test suites that a testing project shows to its users as reference examples.
 
 - **[OmaDeck on e2e](https://e2e.com/examples/omadeck)**: phone-deck tests against a fake desktop.
 - **[Automation Exercise on e2e](https://e2e.com/examples/automation-exercise)**: a full shop journey suite, with ad networks blocked for stable CI runs.
+- **[Selenium docs](https://github.com/SeleniumHQ/seleniumhq.github.io)**, the documentation on selenium.dev: tested examples for [the Listeners page](https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3000) in Java and Python, and [the Expected Conditions page](https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3009) in Java and JavaScript.
 
 ## My own projects
 
